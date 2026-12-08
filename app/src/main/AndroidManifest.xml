@@ -1,0 +1,30 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.minecraftdungeons">
+
+    <application
+        android:name=".MyApplication"
+        android:allowBackup="true"
+        android:label="Minecraft Dungeons Port"
+        android:theme="@style/Theme.MinecraftDungeons">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true" />
+        <activity
+            android:name=".SaveActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TowerActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>
