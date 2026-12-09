@@ -6,8 +6,6 @@ import android.widget.Button
 import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import com.microsoft.identity.client.*
-import com.microsoft.identity.client.callback.AuthenticationCallback
-import com.microsoft.identity.client.callback.IMultipleAccountApplicationCreatedListener
 import com.microsoft.identity.client.exception.MsalException
 
 class LoginActivity : AppCompatActivity() {
